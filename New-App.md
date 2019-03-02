@@ -39,7 +39,10 @@ The point of `Initialization` option is to set the flow of resources initializat
     Initialization :> (
       SetInjected["$Resource", "*.png", "*", Infinity];       
         (*interpreted as $Resource = <|
-           "path1" -> <|"to1" -> <|"fileBaseName1" -> fileContent|>, "fileBaseName2" -> fileContent2|>|>   *)
+           "path1" -> <|"to1" -> <|"fileBaseName1" -> fileContent|>, 
+                        "fileBaseName2" -> fileContent2
+                      |>
+          |> *)
 
       SetInjected["data", "data/data.m"]  
         (*interpreted as data = fileContent *)
@@ -50,8 +53,9 @@ The point of `Initialization` option is to set the flow of resources initializat
           to be in $ContextPath/$Packages from now on*)
 
       GetInjected["MySecondPackage`", "ContextRules" -> Automatic]; (* BETA *)
-        (* as above, additionally ContextRules blocks BeginPackage to interpret "MySecondPackage`" as "`MySecondPackage`",
-           effectively pushing package's context down to notebook's context*)
+        (* as above, additionally ContextRules blocks BeginPackage to interpret 
+           "MySecondPackage`" as "`MySecondPackage`", effectively pushing 
+           package's context down to notebook's context*)
 
       GetInjected["MyFirstAppSource.wl"] 
         (*Injects FindFile @ "MyPackage`" and parses it during app initialization*)        
