@@ -57,10 +57,10 @@ The point of `Initialization` option is to set the flow of resources initializat
            "MySecondPackage`" as "`MySecondPackage`", effectively pushing 
            package's context down to notebook's context*)
 
-      GetInjected["MyFirstAppSource.wl"] 
+      GetInjected["MyFirstAppSource.wl"]; 
         (*Injects FindFile @ "MyPackage`" and parses it during app initialization*)        
         
-      ; Symbol["AppInitialization"][]
+      Symbol["AppInitialization"][]
     )
 ```
 
