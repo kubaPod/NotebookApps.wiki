@@ -35,6 +35,7 @@ The point of `Initialization` option is to set the flow of resources initializat
 
 ### More complex Initialization
 
+```Mathematica
     Initialization :> (
       SetInjected["$Resource", "*.png", "*", Infinity];       
         (*interpreted as $Resource = <|
@@ -53,10 +54,9 @@ The point of `Initialization` option is to set the flow of resources initializat
            effectively pushing package's context down to notebook's context*)
 
       GetInjected["MyFirstAppSource.wl"] 
-        (*Injects FindFile @ "MyPackage`" and parses it during app initialization*)
-
-        
+        (*Injects FindFile @ "MyPackage`" and parses it during app initialization*)        
         
       ; Symbol["AppInitialization"][]
     )
+```
 
