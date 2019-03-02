@@ -1,16 +1,7 @@
-# Quick introduction to NotebookApps
+# New app
 
-The goal of ``NotebookApps` `` is to make creating complex single file (but not only) notebook/cdf apps easy.
+Setting up a new app project is as simple as that:
 
-It provides: 
-
-- a local context and a generic loading panel so you can only focus on writing your gui logic
-
-- methods to embed your scripts and packages(beta) so that they can benefit from that localized environment (multiple instances of the app are not interfering)
-
-- methods to embed e.g. image resources stored in your build directory 
-
-## New app
 ```Mathematica
 Needs @ "NotebookApps`"
 SetDirectory @ $TemporaryDirectory
