@@ -1,5 +1,3 @@
-# New app
-
 Setting up a new app project is as simple as that:
 
 ```Mathematica
